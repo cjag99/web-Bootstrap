@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estilos bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-info-subtle">
+    <nav class="navbar navbar-expand-lg bg-info">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Málaga</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"
+                >Sobre Málaga</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Comer</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Museos
+              </a>
+              <!--<ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>-->
+            </li>
+            <!--<li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>-->
+          </ul>
+          <!--<form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>-->
+        </div>
+      </div>
+    </nav>
+    <div id="wrapper" class="container bg-white">
+      <section id="hero">
+        <div id="carouselExampleCaptions" class="carousel slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleCaptions"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="https://fastly.picsum.photos/id/890/800/450.jpg?hmac=tDh0RIbEKZBDvQlF7zxz-zPI_j2RGIE4nbBeM8DychQ"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Lorem ipsum</h5>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Quisquam, quod.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://fastly.picsum.photos/id/770/800/450.jpg?hmac=6C_l56ZS8-e6yLxY-9yWdXnNHAnddLW5mFmaX743dm4"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Ipsum Lorem</h5>
+                <p>
+                  Ipsum Lorem dolor sit amet consectetur adipisicing elit.
+                  Quisquam, quod.
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="https://fastly.picsum.photos/id/872/800/450.jpg?hmac=_ta0rk_ZOtgTb9tli7UR7rUpo3xlMXMs9a2AXXF2yf0"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>IpLorem</h5>
+                <p>
+                  ipsium dolor sit amet consectetur adipisicing elit. Quisquam,
+                </p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      <section id="about">
+        <p class="text-center fs-2 fw-bolder my-3">Sobre Málaga:</p>
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-6 p-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae id
+              repudiandae odio quis. Consectetur et quasi, neque laboriosam
+              numquam tempora, suscipit, minus maxime placeat ratione
+              consequuntur deleniti eaque voluptates quaerat.
+            </div>
+            <div class="col-12 col-md-6 p-3">
+              <img
+                class="w-75 rounded-circle"
+                src="https://fastly.picsum.photos/id/627/400/400.jpg?hmac=LSCElVYrPG5IFocJL1Pi29YYSpykBK5r6G-EC_srdQM"
+                alt="uphglahgs"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="comer" class="bg-secondary-subtle py-5">
+        <p class="text-center fs-2 fw-bolder my-3">Comer en Málaga:</p>
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card my-2">
+                <img
+                  src="https://fastly.picsum.photos/id/630/300/200.jpg?hmac=dSM5_yM5Z9Pb3CX6OviVW3dEbyHmkD04otrIKU2LQ50"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card my-2">
+                <img
+                  src="https://fastly.picsum.photos/id/630/300/200.jpg?hmac=dSM5_yM5Z9Pb3CX6OviVW3dEbyHmkD04otrIKU2LQ50"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card my-2">
+                <img
+                  src="https://fastly.picsum.photos/id/630/300/200.jpg?hmac=dSM5_yM5Z9Pb3CX6OviVW3dEbyHmkD04otrIKU2LQ50"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card my-2">
+                <img
+                  src="https://fastly.picsum.photos/id/630/300/200.jpg?hmac=dSM5_yM5Z9Pb3CX6OviVW3dEbyHmkD04otrIKU2LQ50"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Card title</h5>
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="museo">
+        <p class="text-center fs-2 fw-bolder my-3">Museos en Málaga:</p>
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/fYcPs7LSVyk?si=RzkPY4fYVp1RVt_F"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/HlvwHtoTt5U?si=vBBIlXkofJamhdx5"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/MXL1VH98its?si=ZHM9UVKKcRFxVXqL"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/04dPH5w6MuM?si=zWAzdZrA3nc1Xy7a"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/bNQ2ur-CgaQ?si=vq5ZTDGN4fTCIYdc"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4">
+              <div class="ratio ratio-16x9 my-2">
+                <iframe
+                  src="https://www.youtube.com/embed/cqOniRyEU2A?si=VDchBFJDOItWRbKA"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="bg-secondary-subtle py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-12 col-lg-6">
+              <p>Dónde estamos</p>
+              <div class="ratio ratio-4x3 p-5">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3201.671352398092!2d-4.502265510982924!3d36.634296705609735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72fb7631731123%3A0x6b7c81f710da094b!2sIES%20Playamar!5e0!3m2!1ses!2ses!4v1759852475076!5m2!1ses!2ses"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <p>¿Qué debes saber?</p>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">Sobre Málaga</a></li>
+                <li><a href="#comer">Comer</a></li>
+                <li><a href="#museo">Museos</a></li>
+              </ul>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <p>Siguenos en redes sociales</p>
+
+              <ul>
+                <li>
+                  <a
+                    class="text-decoration-none"
+                    href="https://www.instagram.com"
+                    target="_blank"
+                    ><span class="bi bi-instagram fs-1"></span> Instagram</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.instagram.com"><span></span></a>
+                </li>
+                <li>
+                  <a href=""><span></span></a>
+                </li>
+                <li>
+                  <a href=""><span></span></a>
+                </li>
+                <li>
+                  <a href=""><span></span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
